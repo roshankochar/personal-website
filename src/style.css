@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+
 :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -296,118 +298,40 @@ code {
 }
 
 /* Coming Soon Page Styles */
+#app {
+  border: none !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
 .coming-soon-container {
   width: 100%;
   height: 100svh;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, var(--bg) 0%, var(--accent-bg) 100%);
+  background: #f5f1ed;
   position: relative;
-  overflow: hidden;
-
-  &::before {
-    content: '';
-    position: absolute;
-    top: -50%;
-    right: -20%;
-    width: 500px;
-    height: 500px;
-    background: radial-gradient(circle, var(--accent) 0%, transparent 70%);
-    opacity: 0.1;
-    border-radius: 50%;
-    pointer-events: none;
-  }
-
-  &::after {
-    content: '';
-    position: absolute;
-    bottom: -30%;
-    left: -10%;
-    width: 400px;
-    height: 400px;
-    background: radial-gradient(circle, var(--accent) 0%, transparent 70%);
-    opacity: 0.08;
-    border-radius: 50%;
-    pointer-events: none;
-  }
-}
-
-.coming-soon-container .content {
-  position: relative;
-  z-index: 1;
-  text-align: center;
-  max-width: 600px;
-  padding: 40px;
+  margin: 0;
+  padding: 0;
 }
 
 .coming-soon-container .title {
-  font-size: 72px;
-  font-weight: 600;
-  margin: 0 0 16px;
-  background: linear-gradient(135deg, var(--accent) 0%, var(--text-h) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  letter-spacing: -2px;
+  font-size: 120px;
+  font-weight: 700;
+  margin: 0;
+  color: #5a4a3a;
+  letter-spacing: -1px;
+  font-family: 'Playfair Display', serif;
+  text-shadow: 2px 2px 4px rgba(90, 74, 58, 0.08);
 
   @media (max-width: 768px) {
-    font-size: 48px;
-  }
-}
-
-.coming-soon-container .subtitle {
-  font-size: 24px;
-  color: var(--text);
-  margin: 0 0 40px;
-  font-weight: 300;
-
-  @media (max-width: 768px) {
-    font-size: 18px;
-  }
-}
-
-.coming-soon-container .description {
-  font-size: 16px;
-  color: var(--text);
-  margin-top: 32px;
-  font-weight: 300;
-}
-
-.dot-animation {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  margin: 32px 0;
-}
-
-.dot {
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background: var(--accent);
-  animation: pulse 1.4s ease-in-out infinite;
-
-  &:nth-child(1) {
-    animation-delay: 0s;
+    font-size: 72px;
   }
 
-  &:nth-child(2) {
-    animation-delay: 0.2s;
-  }
-
-  &:nth-child(3) {
-    animation-delay: 0.4s;
-  }
-}
-
-@keyframes pulse {
-  0%, 100% {
-    opacity: 0.4;
-    transform: scale(0.8);
-  }
-  50% {
-    opacity: 1;
-    transform: scale(1);
+  @media (max-width: 480px) {
+    font-size: 54px;
   }
 }
